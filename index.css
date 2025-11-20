@@ -1,0 +1,53 @@
+*{
+    padding:0px;
+    margin:0px;
+}
+/* @font-face {
+    font-family: digi;
+    src: url(../../ASSET/FONT/HighwayMan_PERSONAL_USE_ONLY.otf);
+} */
+body{
+    width:100%;
+    height:100vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(45deg,aqua,purple);
+    /* font-family: digi; */
+    font-family: 'Times New Roman', Times, serif;
+}
+#container{
+    width:140vh;
+    height:80vh;
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px black;
+    border:2px solid white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    position:absolute;
+    backdrop-filter: blur(10px) brightness(80%);
+}
+#sec{
+    font-size: 100vh;
+    letter-spacing: 9vw;
+    color:white;
+    -webkit-text-stroke: 1px black;
+    text-shadow: 5px 5px 5px black;
+}
+#time{
+    font-size: 6vw;
+    letter-spacing: 1vw;
+    color:lawngreen;
+    text-shadow: 5px 5px 5px black;
+}
+#date,#day{
+    font-size: 3vw;
+    letter-spacing: 1vw;
+    color:white;
+    text-shadow: 5px 5px 5px black;
+}
+#day{
+    letter-spacing: 0px;
+}
